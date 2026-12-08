@@ -1,21 +1,54 @@
-2026-09-07 19:46:52 INFO  Utils:112 - [TestNG] Running:
+2026-12-08 19:44:17 INFO  Utils:112 - [TestNG] Running:
   C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Master.xml
 
-2026-09-07 19:47:04 INFO  TC02_LoginTest:16 - -----------Starting TC_02_LoginTest---------------
-2026-09-07 19:47:32 INFO  TC02_LoginTest:40 - User is logged in successfully!!
-2026-09-07 19:47:32 INFO  TC02_LoginTest:45 - ****** Finished TC_02_LoginTest *****
-2026-09-07 19:47:40 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 19:47:43 INFO  TC03_LoginDDT:24 - Landed on login page
-2026-09-07 19:47:45 ERROR TC03_LoginDDT:64 - Exception occurred: 
-org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="submit" data-qa="login-button" class="btn btn-default">...</button> is not clickable at point (278, 433). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260901/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CM6w_7_U3JYDFeuOygIdLmcbkw" data-load-complete="true"></iframe>
-  (Session info: chrome=152.0.7977.66)
+2026-12-08 19:44:29 INFO  TC02_LoginTest:16 - -----------Starting TC_02_LoginTest---------------
+2026-12-08 19:44:29 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:44:33 INFO  Login:35 - Entering email: testJohnDoe0710@gmail.com
+2026-12-08 19:44:33 INFO  Login:40 - Entering pwd: 
+2026-12-08 19:44:33 INFO  Login:45 - Clicking on login button...
+2026-12-08 19:44:33 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 19:44:38 INFO  TC02_LoginTest:40 - User is logged in successfully!!
+2026-12-08 19:44:38 INFO  TC02_LoginTest:45 - ****** Finished TC_02_LoginTest *****
+2026-12-08 19:44:44 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 19:44:44 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:44:48 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 19:44:48 INFO  Login:35 - Entering email: testJohnDoe0710@gmail.com
+2026-12-08 19:44:48 INFO  Login:40 - Entering pwd: 
+2026-12-08 19:44:48 INFO  Login:45 - Clicking on login button...
+2026-12-08 19:44:51 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 19:44:51 INFO  TC03_LoginDDT:32 - Expected result from Excel: Valid
+2026-12-08 19:44:51 INFO  TC03_LoginDDT:33 - Actual login status: true
+2026-12-08 19:44:51 INFO  MyAccountPage:32 - Clicking on logout button... 
+2026-12-08 19:44:53 INFO  TC03_LoginDDT:39 - Valid credentials -- logging out
+2026-12-08 19:44:53 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 19:44:53 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 19:44:53 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:44:55 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 19:44:55 INFO  Login:35 - Entering email: sfetv@mailinator.com
+2026-12-08 19:44:55 INFO  Login:40 - Entering pwd: 
+2026-12-08 19:44:55 INFO  Login:45 - Clicking on login button...
+2026-12-08 19:44:58 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 19:44:58 INFO  TC03_LoginDDT:32 - Expected result from Excel: Valid
+2026-12-08 19:44:58 INFO  TC03_LoginDDT:33 - Actual login status: true
+2026-12-08 19:44:58 INFO  MyAccountPage:32 - Clicking on logout button... 
+2026-12-08 19:45:22 INFO  TC03_LoginDDT:39 - Valid credentials -- logging out
+2026-12-08 19:45:22 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 19:45:22 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 19:45:22 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:45:25 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 19:45:25 INFO  Login:35 - Entering email: sfetv@mailinator.com
+2026-12-08 19:45:25 INFO  Login:40 - Entering pwd: 
+2026-12-08 19:45:25 INFO  Login:45 - Clicking on login button...
+2026-12-08 19:45:27 ERROR TC03_LoginDDT:64 - Exception occurred: 
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="submit" data-qa="login-button" class="btn btn-default">...</button> is not clickable at point (219, 433). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/html/r20261207/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CLG1scr_w5gDFe2S2AUd9h0gvA" data-load-complete="true"></iframe>
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [af68204b26b7928e8461181761107c9e, clickElement {id=f.6843956560E7AED525921AB5FA1C6002.d.99E5CAA96F83264A39BE96D600543565.e.80}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.66, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65325}, goog:processID: 16788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65325/devtoo..., se:cdpVersion: 152.0.7977.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (af68204b26b7928e8461181761107c9e)] -> xpath: //div[@class='login-form']//form//button[contains(text(),'Login')]]
-Session ID: af68204b26b7928e8461181761107c9e
+Command: [ca4070f9205027f1ccc80f0ba574f464, clickElement {id=f.1EC7CFCA11F813438810064B44AE8EF0.d.B32C450E92DD01DBE1438A430B92F693.e.2951}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63660}, goog:processID: 12496, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63660/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (ca4070f9205027f1ccc80f0ba574f464)] -> xpath: //div[@class='login-form']//form//button[contains(text(),'Login')]]
+Session ID: ca4070f9205027f1ccc80f0ba574f464
 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[?:?]
 	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
@@ -35,417 +68,6 @@ Session ID: af68204b26b7928e8461181761107c9e
 	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
 	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51) ~[selenium-support-4.20.0.jar:?]
 	at com.sun.proxy.$Proxy30.click(Unknown Source) ~[?:?]
-	at pageObjects.Login.loginBtn(Login.java:44) ~[test-classes/:?]
-	at testCases.TC03_LoginDDT.verify_login_ddt(TC03_LoginDDT.java:28) ~[test-classes/:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:848) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestRunner.run(TestRunner.java:621) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1114) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.run(TestNG.java:1082) [testng-7.8.0.jar:7.8.0]
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
-2026-09-07 19:47:45 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
-2026-09-07 19:47:45 ERROR ExtentReportManager:109 - Test Failed: Test failed due to exception: element click intercepted: Element <button type="submit" data-qa="login-button" class="btn btn-default">...</button> is not clickable at point (278, 433). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260901/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CM6w_7_U3JYDFeuOygIdLmcbkw" data-load-complete="true"></iframe>
-  (Session info: chrome=152.0.7977.66)
-Build info: version: '4.20.0', revision: '866c76ca80'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [af68204b26b7928e8461181761107c9e, clickElement {id=f.6843956560E7AED525921AB5FA1C6002.d.99E5CAA96F83264A39BE96D600543565.e.80}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.66, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65325}, goog:processID: 16788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65325/devtoo..., se:cdpVersion: 152.0.7977.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (af68204b26b7928e8461181761107c9e)] -> xpath: //div[@class='login-form']//form//button[contains(text(),'Login')]]
-Session ID: af68204b26b7928e8461181761107c9e
-2026-09-07 19:47:45 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 19:47:46 ERROR TC03_LoginDDT:64 - Exception occurred: 
-org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="/login" style="color: orange;">...</a> is not clickable at point (873, 39). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260901/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CM6w_7_U3JYDFeuOygIdLmcbkw" data-load-complete="true"></iframe>
-  (Session info: chrome=152.0.7977.66)
-Build info: version: '4.20.0', revision: '866c76ca80'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [af68204b26b7928e8461181761107c9e, clickElement {id=f.6843956560E7AED525921AB5FA1C6002.d.99E5CAA96F83264A39BE96D600543565.e.96}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.66, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65325}, goog:processID: 16788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65325/devtoo..., se:cdpVersion: 152.0.7977.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (af68204b26b7928e8461181761107c9e)] -> xpath: //a[@href='/login']]
-Session ID: af68204b26b7928e8461181761107c9e
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490) ~[?:?]
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76) ~[selenium-remote-driver-4.20.0.jar:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51) ~[selenium-support-4.20.0.jar:?]
-	at com.sun.proxy.$Proxy30.click(Unknown Source) ~[?:?]
-	at pageObjects.HomePage.clickLogin(HomePage.java:19) ~[test-classes/:?]
-	at testCases.TC03_LoginDDT.verify_login_ddt(TC03_LoginDDT.java:22) ~[test-classes/:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:848) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestRunner.run(TestRunner.java:621) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1114) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.run(TestNG.java:1082) [testng-7.8.0.jar:7.8.0]
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
-2026-09-07 19:47:46 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
-2026-09-07 19:47:46 ERROR ExtentReportManager:109 - Test Failed: Test failed due to exception: element click intercepted: Element <a href="/login" style="color: orange;">...</a> is not clickable at point (873, 39). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260901/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CM6w_7_U3JYDFeuOygIdLmcbkw" data-load-complete="true"></iframe>
-  (Session info: chrome=152.0.7977.66)
-Build info: version: '4.20.0', revision: '866c76ca80'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [af68204b26b7928e8461181761107c9e, clickElement {id=f.6843956560E7AED525921AB5FA1C6002.d.99E5CAA96F83264A39BE96D600543565.e.96}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.66, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65325}, goog:processID: 16788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65325/devtoo..., se:cdpVersion: 152.0.7977.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (af68204b26b7928e8461181761107c9e)] -> xpath: //a[@href='/login']]
-Session ID: af68204b26b7928e8461181761107c9e
-2026-09-07 19:47:47 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 19:47:48 ERROR TC03_LoginDDT:64 - Exception occurred: 
-org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="/login" style="color: orange;">...</a> is not clickable at point (873, 39). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260901/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CM6w_7_U3JYDFeuOygIdLmcbkw" data-load-complete="true"></iframe>
-  (Session info: chrome=152.0.7977.66)
-Build info: version: '4.20.0', revision: '866c76ca80'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [af68204b26b7928e8461181761107c9e, clickElement {id=f.6843956560E7AED525921AB5FA1C6002.d.99E5CAA96F83264A39BE96D600543565.e.96}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.66, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65325}, goog:processID: 16788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65325/devtoo..., se:cdpVersion: 152.0.7977.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (af68204b26b7928e8461181761107c9e)] -> xpath: //a[@href='/login']]
-Session ID: af68204b26b7928e8461181761107c9e
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490) ~[?:?]
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76) ~[selenium-remote-driver-4.20.0.jar:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51) ~[selenium-support-4.20.0.jar:?]
-	at com.sun.proxy.$Proxy30.click(Unknown Source) ~[?:?]
-	at pageObjects.HomePage.clickLogin(HomePage.java:19) ~[test-classes/:?]
-	at testCases.TC03_LoginDDT.verify_login_ddt(TC03_LoginDDT.java:22) ~[test-classes/:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:848) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestRunner.run(TestRunner.java:621) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1114) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.run(TestNG.java:1082) [testng-7.8.0.jar:7.8.0]
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
-2026-09-07 19:47:48 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
-2026-09-07 19:47:48 ERROR ExtentReportManager:109 - Test Failed: Test failed due to exception: element click intercepted: Element <a href="/login" style="color: orange;">...</a> is not clickable at point (873, 39). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260901/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CM6w_7_U3JYDFeuOygIdLmcbkw" data-load-complete="true"></iframe>
-  (Session info: chrome=152.0.7977.66)
-Build info: version: '4.20.0', revision: '866c76ca80'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [af68204b26b7928e8461181761107c9e, clickElement {id=f.6843956560E7AED525921AB5FA1C6002.d.99E5CAA96F83264A39BE96D600543565.e.96}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.66, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65325}, goog:processID: 16788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65325/devtoo..., se:cdpVersion: 152.0.7977.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (af68204b26b7928e8461181761107c9e)] -> xpath: //a[@href='/login']]
-Session ID: af68204b26b7928e8461181761107c9e
-2026-09-07 19:47:48 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 19:47:49 ERROR TC03_LoginDDT:64 - Exception occurred: 
-org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="/login" style="color: orange;">...</a> is not clickable at point (873, 39). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260901/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CM6w_7_U3JYDFeuOygIdLmcbkw" data-load-complete="true"></iframe>
-  (Session info: chrome=152.0.7977.66)
-Build info: version: '4.20.0', revision: '866c76ca80'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [af68204b26b7928e8461181761107c9e, clickElement {id=f.6843956560E7AED525921AB5FA1C6002.d.99E5CAA96F83264A39BE96D600543565.e.96}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.66, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65325}, goog:processID: 16788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65325/devtoo..., se:cdpVersion: 152.0.7977.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (af68204b26b7928e8461181761107c9e)] -> xpath: //a[@href='/login']]
-Session ID: af68204b26b7928e8461181761107c9e
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490) ~[?:?]
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76) ~[selenium-remote-driver-4.20.0.jar:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51) ~[selenium-support-4.20.0.jar:?]
-	at com.sun.proxy.$Proxy30.click(Unknown Source) ~[?:?]
-	at pageObjects.HomePage.clickLogin(HomePage.java:19) ~[test-classes/:?]
-	at testCases.TC03_LoginDDT.verify_login_ddt(TC03_LoginDDT.java:22) ~[test-classes/:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:848) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestRunner.run(TestRunner.java:621) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1114) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.run(TestNG.java:1082) [testng-7.8.0.jar:7.8.0]
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
-2026-09-07 19:47:49 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
-2026-09-07 19:47:49 ERROR ExtentReportManager:109 - Test Failed: Test failed due to exception: element click intercepted: Element <a href="/login" style="color: orange;">...</a> is not clickable at point (873, 39). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260901/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CM6w_7_U3JYDFeuOygIdLmcbkw" data-load-complete="true"></iframe>
-  (Session info: chrome=152.0.7977.66)
-Build info: version: '4.20.0', revision: '866c76ca80'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [af68204b26b7928e8461181761107c9e, clickElement {id=f.6843956560E7AED525921AB5FA1C6002.d.99E5CAA96F83264A39BE96D600543565.e.96}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.66, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65325}, goog:processID: 16788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65325/devtoo..., se:cdpVersion: 152.0.7977.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (af68204b26b7928e8461181761107c9e)] -> xpath: //a[@href='/login']]
-Session ID: af68204b26b7928e8461181761107c9e
-2026-09-07 19:47:50 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 19:47:53 INFO  TC03_LoginDDT:24 - Landed on login page
-2026-09-07 19:48:06 INFO  Utils:112 - [TestNG] Running:
-  C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Master.xml
-
-2026-09-07 19:48:13 INFO  TC02_LoginTest:16 - -----------Starting TC_02_LoginTest---------------
-2026-09-07 19:48:21 INFO  TC02_LoginTest:40 - User is logged in successfully!!
-2026-09-07 19:48:21 INFO  TC02_LoginTest:45 - ****** Finished TC_02_LoginTest *****
-2026-09-07 19:48:27 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 19:48:31 INFO  TC03_LoginDDT:24 - Landed on login page
-2026-09-07 19:48:34 INFO  TC03_LoginDDT:32 - Expected result from Excel: Valid
-2026-09-07 19:48:34 INFO  TC03_LoginDDT:33 - Actual login status: true
-2026-09-07 19:48:37 INFO  TC03_LoginDDT:39 - Valid credentials -- logging out
-2026-09-07 19:48:37 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
-2026-09-07 19:48:37 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 19:48:39 INFO  TC03_LoginDDT:24 - Landed on login page
-2026-09-07 19:48:43 INFO  TC03_LoginDDT:32 - Expected result from Excel: Valid
-2026-09-07 19:48:43 INFO  TC03_LoginDDT:33 - Actual login status: true
-2026-09-07 19:48:45 INFO  TC03_LoginDDT:39 - Valid credentials -- logging out
-2026-09-07 19:48:45 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
-2026-09-07 19:48:45 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 19:48:47 INFO  TC03_LoginDDT:24 - Landed on login page
-2026-09-07 19:49:08 INFO  TC03_LoginDDT:32 - Expected result from Excel: Invalid
-2026-09-07 19:49:08 INFO  TC03_LoginDDT:33 - Actual login status: false
-2026-09-07 19:49:08 INFO  TC03_LoginDDT:56 - Invalid credentials -- login failed as expected
-2026-09-07 19:49:08 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
-2026-09-07 19:49:08 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 19:49:11 INFO  TC03_LoginDDT:24 - Landed on login page
-2026-09-07 19:49:31 INFO  TC03_LoginDDT:32 - Expected result from Excel: Invalid
-2026-09-07 19:49:31 INFO  TC03_LoginDDT:33 - Actual login status: false
-2026-09-07 19:49:31 INFO  TC03_LoginDDT:56 - Invalid credentials -- login failed as expected
-2026-09-07 19:49:31 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
-2026-09-07 19:49:31 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 19:49:34 INFO  TC03_LoginDDT:24 - Landed on login page
-2026-09-07 19:49:54 INFO  TC03_LoginDDT:32 - Expected result from Excel: Invalid
-2026-09-07 19:49:54 INFO  TC03_LoginDDT:33 - Actual login status: false
-2026-09-07 19:49:54 INFO  TC03_LoginDDT:56 - Invalid credentials -- login failed as expected
-2026-09-07 19:49:54 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
-2026-09-07 20:19:52 INFO  Utils:112 - [TestNG] Running:
-  C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Grid-Docker.xml
-
-2026-09-07 20:20:23 INFO  Utils:112 - [TestNG] Running:
-  C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Grid-Docker.xml
-
-2026-09-07 20:21:06 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 20:21:06 INFO  HomePage:19 - Clicking on logging button... 
-2026-09-07 20:24:14 ERROR TC03_LoginDDT:64 - Exception occurred: 
-org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
-Build info: version: '4.20.0', revision: '866c76ca80'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.remote.RemoteWebDriver
-Command: [1da7dabbbbf69992d34a0b2de17122b7, clickElement {id=f.CF5B4C56563BF47040CDF8F020108379.d.E2A1589716EA4620909102CE666E3278.e.53}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.178, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:35659}, goog:processID: 237, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.19.0.3:4444/sessio..., se:cdpVersion: 148.0.7778.178, se:containerName: e34d559b2c98, se:deleteSessionOnUi: true, se:downloadsEnabled: true, se:noVncPort: 7900, se:vnc: ws://172.19.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.19.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[RemoteWebDriver: chrome on linux (1da7dabbbbf69992d34a0b2de17122b7)] -> xpath: //a[@href='/login']]
-Session ID: 1da7dabbbbf69992d34a0b2de17122b7
-	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:396) ~[selenium-http-4.20.0.jar:?]
-	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42) ~[selenium-http-4.20.0.jar:?]
-	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55) ~[selenium-http-4.20.0.jar:?]
-	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:352) ~[selenium-http-4.20.0.jar:?]
-	at org.openqa.selenium.remote.tracing.TracedHttpClient.execute(TracedHttpClient.java:54) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:187) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:51) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76) ~[selenium-remote-driver-4.20.0.jar:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51) ~[selenium-support-4.20.0.jar:?]
-	at com.sun.proxy.$Proxy31.click(Unknown Source) ~[?:?]
-	at pageObjects.HomePage.clickLogin(HomePage.java:20) ~[test-classes/:?]
-	at testCases.TC03_LoginDDT.verify_login_ddt(TC03_LoginDDT.java:22) ~[test-classes/:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:848) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestRunner.run(TestRunner.java:621) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.8.0.jar:7.8.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1114) [testng-7.8.0.jar:7.8.0]
-	at org.testng.TestNG.run(TestNG.java:1082) [testng-7.8.0.jar:7.8.0]
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
-Caused by: java.util.concurrent.TimeoutException
-	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1888) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2023) ~[?:?]
-	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:379) ~[selenium-http-4.20.0.jar:?]
-	... 45 more
-2026-09-07 20:24:14 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
-2026-09-07 20:24:14 ERROR ExtentReportManager:109 - Test Failed: Test failed due to exception: java.util.concurrent.TimeoutException
-Build info: version: '4.20.0', revision: '866c76ca80'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.remote.RemoteWebDriver
-Command: [1da7dabbbbf69992d34a0b2de17122b7, clickElement {id=f.CF5B4C56563BF47040CDF8F020108379.d.E2A1589716EA4620909102CE666E3278.e.53}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.178, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:35659}, goog:processID: 237, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.19.0.3:4444/sessio..., se:cdpVersion: 148.0.7778.178, se:containerName: e34d559b2c98, se:deleteSessionOnUi: true, se:downloadsEnabled: true, se:noVncPort: 7900, se:vnc: ws://172.19.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.19.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[RemoteWebDriver: chrome on linux (1da7dabbbbf69992d34a0b2de17122b7)] -> xpath: //a[@href='/login']]
-Session ID: 1da7dabbbbf69992d34a0b2de17122b7
-2026-09-07 21:50:05 INFO  Utils:112 - [TestNG] Running:
-  C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Grid-Docker.xml
-
-2026-09-07 21:51:52 INFO  Utils:112 - [TestNG] Running:
-  C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Grid-Docker.xml
-
-2026-09-07 22:00:43 INFO  Utils:112 - [TestNG] Running:
-  C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Grid-Docker.xml
-
-2026-09-07 22:14:04 INFO  Utils:112 - [TestNG] Running:
-  C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Grid-Docker.xml
-
-2026-09-07 22:14:31 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
-2026-09-07 22:14:31 INFO  HomePage:19 - Clicking on logging button... 
-2026-09-07 22:15:38 INFO  TC03_LoginDDT:24 - Landed on login page
-2026-09-07 22:15:38 INFO  Login:35 - Entering email: testJohnDoe0710@gmail.com
-2026-09-07 22:15:43 INFO  Login:40 - Entering pwd: 
-2026-09-07 22:15:52 INFO  Login:45 - Clicking on login button...
-2026-09-07 22:15:56 ERROR TC03_LoginDDT:64 - Exception occurred: 
-org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="submit" data-qa="login-button" class="btn btn-default">...</button> is not clickable at point (522, 434). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260902/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CMmCuan13JYDFfZNeAAdy0EzzQ" data-load-complete="true"></iframe>
-  (Session info: chrome=148.0.7778.178)
-Build info: version: '4.20.0', revision: '866c76ca80'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.remote.RemoteWebDriver
-Command: [7b98eb75b9dad7d128092911e43cbf03, clickElement {id=f.E10F240D32A14F41BFEDD36AB1F3BE23.d.BA52EDCA7C93A86AA2E219F019EC6056.e.122}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.178, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:45629}, goog:processID: 254, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.19.0.3:4444/sessio..., se:cdpVersion: 148.0.7778.178, se:containerName: 4a8493a76226, se:deleteSessionOnUi: true, se:downloadsEnabled: true, se:noVncPort: 7900, se:vnc: ws://172.19.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.19.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[RemoteWebDriver: chrome on linux (7b98eb75b9dad7d128092911e43cbf03)] -> xpath: //div[@class='login-form']//form//button[contains(text(),'Login')]]
-Session ID: 7b98eb75b9dad7d128092911e43cbf03
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490) ~[?:?]
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:51) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223) ~[selenium-remote-driver-4.20.0.jar:?]
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76) ~[selenium-remote-driver-4.20.0.jar:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51) ~[selenium-support-4.20.0.jar:?]
-	at com.sun.proxy.$Proxy31.click(Unknown Source) ~[?:?]
 	at pageObjects.Login.loginBtn(Login.java:46) ~[test-classes/:?]
 	at testCases.TC03_LoginDDT.verify_login_ddt(TC03_LoginDDT.java:28) ~[test-classes/:?]
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
@@ -476,21 +98,235 @@ Session ID: 7b98eb75b9dad7d128092911e43cbf03
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
-2026-09-07 22:15:56 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
-2026-09-07 22:15:56 ERROR ExtentReportManager:109 - Test Failed: Test failed due to exception: element click intercepted: Element <button type="submit" data-qa="login-button" class="btn btn-default">...</button> is not clickable at point (522, 434). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260902/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CMmCuan13JYDFfZNeAAdy0EzzQ" data-load-complete="true"></iframe>
-  (Session info: chrome=148.0.7778.178)
+2026-12-08 19:45:27 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 19:45:27 ERROR ExtentReportManager:109 - Test Failed: Test failed due to exception: element click intercepted: Element <button type="submit" data-qa="login-button" class="btn btn-default">...</button> is not clickable at point (219, 433). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/html/r20261207/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CLG1scr_w5gDFe2S2AUd9h0gvA" data-load-complete="true"></iframe>
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.remote.RemoteWebDriver
-Command: [7b98eb75b9dad7d128092911e43cbf03, clickElement {id=f.E10F240D32A14F41BFEDD36AB1F3BE23.d.BA52EDCA7C93A86AA2E219F019EC6056.e.122}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.178, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:45629}, goog:processID: 254, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.19.0.3:4444/sessio..., se:cdpVersion: 148.0.7778.178, se:containerName: 4a8493a76226, se:deleteSessionOnUi: true, se:downloadsEnabled: true, se:noVncPort: 7900, se:vnc: ws://172.19.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.19.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[RemoteWebDriver: chrome on linux (7b98eb75b9dad7d128092911e43cbf03)] -> xpath: //div[@class='login-form']//form//button[contains(text(),'Login')]]
-Session ID: 7b98eb75b9dad7d128092911e43cbf03
-2026-09-07 22:17:03 ERROR ExtentReportManager:109 - Test Failed: timeout: Timed out receiving message from renderer: 10.000
-  (Session info: chrome=148.0.7778.178)
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ca4070f9205027f1ccc80f0ba574f464, clickElement {id=f.1EC7CFCA11F813438810064B44AE8EF0.d.B32C450E92DD01DBE1438A430B92F693.e.2951}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63660}, goog:processID: 12496, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63660/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (ca4070f9205027f1ccc80f0ba574f464)] -> xpath: //div[@class='login-form']//form//button[contains(text(),'Login')]]
+Session ID: ca4070f9205027f1ccc80f0ba574f464
+2026-12-08 19:45:34 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 19:45:34 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:45:35 ERROR TC03_LoginDDT:64 - Exception occurred: 
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="/login" style="color: orange;">...</a> is not clickable at point (764, 39). Other element would receive the click: <html lang="en">...</html>
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
-Driver info: org.openqa.selenium.remote.RemoteWebDriver
-Command: [7b98eb75b9dad7d128092911e43cbf03, screenshot {}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.178, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:45629}, goog:processID: 254, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.19.0.3:4444/sessio..., se:cdpVersion: 148.0.7778.178, se:containerName: 4a8493a76226, se:deleteSessionOnUi: true, se:downloadsEnabled: true, se:noVncPort: 7900, se:vnc: ws://172.19.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.19.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 7b98eb75b9dad7d128092911e43cbf03
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ca4070f9205027f1ccc80f0ba574f464, clickElement {id=f.1EC7CFCA11F813438810064B44AE8EF0.d.B32C450E92DD01DBE1438A430B92F693.e.2978}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63660}, goog:processID: 12496, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63660/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (ca4070f9205027f1ccc80f0ba574f464)] -> xpath: //a[@href='/login']]
+Session ID: ca4070f9205027f1ccc80f0ba574f464
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.20.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.20.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.20.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190) ~[selenium-remote-driver-4.20.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.20.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.20.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518) ~[selenium-remote-driver-4.20.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223) ~[selenium-remote-driver-4.20.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76) ~[selenium-remote-driver-4.20.0.jar:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51) ~[selenium-support-4.20.0.jar:?]
+	at com.sun.proxy.$Proxy30.click(Unknown Source) ~[?:?]
+	at pageObjects.HomePage.clickLogin(HomePage.java:20) ~[test-classes/:?]
+	at testCases.TC03_LoginDDT.verify_login_ddt(TC03_LoginDDT.java:22) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:848) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestRunner.run(TestRunner.java:621) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1114) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.run(TestNG.java:1082) [testng-7.8.0.jar:7.8.0]
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
+2026-12-08 19:45:35 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 19:45:35 ERROR ExtentReportManager:109 - Test Failed: Test failed due to exception: element click intercepted: Element <a href="/login" style="color: orange;">...</a> is not clickable at point (764, 39). Other element would receive the click: <html lang="en">...</html>
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.22'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ca4070f9205027f1ccc80f0ba574f464, clickElement {id=f.1EC7CFCA11F813438810064B44AE8EF0.d.B32C450E92DD01DBE1438A430B92F693.e.2978}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\91858\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63660}, goog:processID: 12496, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63660/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (ca4070f9205027f1ccc80f0ba574f464)] -> xpath: //a[@href='/login']]
+Session ID: ca4070f9205027f1ccc80f0ba574f464
+2026-12-08 19:45:36 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 19:45:36 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:45:38 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 19:45:38 INFO  Login:35 - Entering email: sfetv@mailinator.com
+2026-12-08 19:45:38 INFO  Login:40 - Entering pwd: 
+2026-12-08 19:45:38 INFO  Login:45 - Clicking on login button...
+2026-12-08 19:45:38 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 19:45:59 INFO  TC03_LoginDDT:32 - Expected result from Excel: Invalid
+2026-12-08 19:45:59 INFO  TC03_LoginDDT:33 - Actual login status: false
+2026-12-08 19:45:59 INFO  TC03_LoginDDT:56 - Invalid credentials -- login failed as expected
+2026-12-08 19:45:59 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 19:47:10 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Master.xml
+
+2026-12-08 19:47:15 INFO  TC02_LoginTest:16 - -----------Starting TC_02_LoginTest---------------
+2026-12-08 19:47:15 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:47:18 INFO  Login:35 - Entering email: testJohnDoe0710@gmail.com
+2026-12-08 19:47:19 INFO  Login:40 - Entering pwd: 
+2026-12-08 19:47:19 INFO  Login:45 - Clicking on login button...
+2026-12-08 19:47:20 ERROR ExtentReportManager:109 - Test Failed: User is not logged in successfully!!
+2026-12-08 19:47:26 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 19:47:26 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:47:28 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 19:47:28 INFO  Login:35 - Entering email: testJohnDoe0710@gmail.com
+2026-12-08 19:47:28 INFO  Login:40 - Entering pwd: 
+2026-12-08 19:47:28 INFO  Login:45 - Clicking on login button...
+2026-12-08 19:47:32 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 19:47:32 INFO  TC03_LoginDDT:32 - Expected result from Excel: Valid
+2026-12-08 19:47:32 INFO  TC03_LoginDDT:33 - Actual login status: true
+2026-12-08 19:47:32 INFO  MyAccountPage:32 - Clicking on logout button... 
+2026-12-08 19:47:56 INFO  TC03_LoginDDT:39 - Valid credentials -- logging out
+2026-12-08 19:47:56 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 19:47:56 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 19:47:56 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:47:57 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 19:47:57 INFO  Login:35 - Entering email: sfetv@mailinator.com
+2026-12-08 19:47:57 INFO  Login:40 - Entering pwd: 
+2026-12-08 19:47:58 INFO  Login:45 - Clicking on login button...
+2026-12-08 19:48:00 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 19:48:00 INFO  TC03_LoginDDT:32 - Expected result from Excel: Valid
+2026-12-08 19:48:00 INFO  TC03_LoginDDT:33 - Actual login status: true
+2026-12-08 19:48:00 INFO  MyAccountPage:32 - Clicking on logout button... 
+2026-12-08 19:48:02 INFO  TC03_LoginDDT:39 - Valid credentials -- logging out
+2026-12-08 19:48:02 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 19:48:02 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 19:48:02 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:48:03 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 19:48:03 INFO  Login:35 - Entering email: sfetv@mailinator.com
+2026-12-08 19:48:03 INFO  Login:40 - Entering pwd: 
+2026-12-08 19:48:04 INFO  Login:45 - Clicking on login button...
+2026-12-08 19:48:04 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 19:48:24 INFO  TC03_LoginDDT:32 - Expected result from Excel: Invalid
+2026-12-08 19:48:24 INFO  TC03_LoginDDT:33 - Actual login status: false
+2026-12-08 19:48:24 INFO  TC03_LoginDDT:56 - Invalid credentials -- login failed as expected
+2026-12-08 19:48:24 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 19:48:24 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 19:48:24 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:48:26 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 19:48:26 INFO  Login:35 - Entering email: 
+2026-12-08 19:48:26 INFO  Login:40 - Entering pwd: 
+2026-12-08 19:48:26 INFO  Login:45 - Clicking on login button...
+2026-12-08 19:48:26 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 19:48:46 INFO  TC03_LoginDDT:32 - Expected result from Excel: Invalid
+2026-12-08 19:48:46 INFO  TC03_LoginDDT:33 - Actual login status: false
+2026-12-08 19:48:46 INFO  TC03_LoginDDT:56 - Invalid credentials -- login failed as expected
+2026-12-08 19:48:46 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 19:48:46 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 19:48:46 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 19:48:48 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 19:48:48 INFO  Login:35 - Entering email: sfetv@mailinator.com
+2026-12-08 19:48:48 INFO  Login:40 - Entering pwd: 
+2026-12-08 19:48:48 INFO  Login:45 - Clicking on login button...
+2026-12-08 19:48:48 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 19:49:08 INFO  TC03_LoginDDT:32 - Expected result from Excel: Invalid
+2026-12-08 19:49:08 INFO  TC03_LoginDDT:33 - Actual login status: false
+2026-12-08 19:49:08 INFO  TC03_LoginDDT:56 - Invalid credentials -- login failed as expected
+2026-12-08 19:49:08 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 20:02:25 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Master.xml
+
+2026-12-08 20:06:15 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Master.xml
+
+2026-12-08 20:07:35 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\91858\eclipse-workspace\E-CommerceSiteV121\Grid-Docker.xml
+
+2026-12-08 20:07:50 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 20:07:50 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 20:07:54 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 20:07:54 INFO  Login:35 - Entering email: testJohnDoe0710@gmail.com
+2026-12-08 20:07:56 INFO  Login:40 - Entering pwd: 
+2026-12-08 20:07:56 INFO  Login:45 - Clicking on login button...
+2026-12-08 20:08:01 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 20:08:02 INFO  TC03_LoginDDT:32 - Expected result from Excel: Valid
+2026-12-08 20:08:02 INFO  TC03_LoginDDT:33 - Actual login status: true
+2026-12-08 20:08:02 INFO  MyAccountPage:32 - Clicking on logout button... 
+2026-12-08 20:08:04 INFO  TC03_LoginDDT:39 - Valid credentials -- logging out
+2026-12-08 20:08:04 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 20:08:04 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 20:08:04 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 20:08:06 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 20:08:06 INFO  Login:35 - Entering email: sfetv@mailinator.com
+2026-12-08 20:08:06 INFO  Login:40 - Entering pwd: 
+2026-12-08 20:08:07 INFO  Login:45 - Clicking on login button...
+2026-12-08 20:08:10 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 20:08:10 INFO  TC03_LoginDDT:32 - Expected result from Excel: Valid
+2026-12-08 20:08:10 INFO  TC03_LoginDDT:33 - Actual login status: true
+2026-12-08 20:08:10 INFO  MyAccountPage:32 - Clicking on logout button... 
+2026-12-08 20:08:12 INFO  TC03_LoginDDT:39 - Valid credentials -- logging out
+2026-12-08 20:08:12 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 20:08:12 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 20:08:12 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 20:08:14 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 20:08:14 INFO  Login:35 - Entering email: sfetv@mailinator.com
+2026-12-08 20:08:15 INFO  Login:40 - Entering pwd: 
+2026-12-08 20:08:15 INFO  Login:45 - Clicking on login button...
+2026-12-08 20:08:17 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 20:08:37 INFO  TC03_LoginDDT:32 - Expected result from Excel: Invalid
+2026-12-08 20:08:37 INFO  TC03_LoginDDT:33 - Actual login status: false
+2026-12-08 20:08:37 INFO  TC03_LoginDDT:56 - Invalid credentials -- login failed as expected
+2026-12-08 20:08:37 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 20:08:37 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 20:08:37 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 20:08:40 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 20:08:40 INFO  Login:35 - Entering email: 
+2026-12-08 20:08:40 INFO  Login:40 - Entering pwd: 
+2026-12-08 20:08:41 INFO  Login:45 - Clicking on login button...
+2026-12-08 20:08:41 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 20:09:01 INFO  TC03_LoginDDT:32 - Expected result from Excel: Invalid
+2026-12-08 20:09:01 INFO  TC03_LoginDDT:33 - Actual login status: false
+2026-12-08 20:09:01 INFO  TC03_LoginDDT:56 - Invalid credentials -- login failed as expected
+2026-12-08 20:09:01 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 20:09:01 INFO  TC03_LoginDDT:19 - ------Starting TC03_LoginDDT class
+2026-12-08 20:09:01 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 20:09:03 INFO  TC03_LoginDDT:24 - Landed on login page
+2026-12-08 20:09:03 INFO  Login:35 - Entering email: sfetv@mailinator.com
+2026-12-08 20:09:04 INFO  Login:40 - Entering pwd: 
+2026-12-08 20:09:04 INFO  Login:45 - Clicking on login button...
+2026-12-08 20:09:04 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 20:09:24 INFO  TC03_LoginDDT:32 - Expected result from Excel: Invalid
+2026-12-08 20:09:24 INFO  TC03_LoginDDT:33 - Actual login status: false
+2026-12-08 20:09:24 INFO  TC03_LoginDDT:56 - Invalid credentials -- login failed as expected
+2026-12-08 20:09:24 INFO  TC03_LoginDDT:68 - ------Finished TC03_LoginDDT class
+2026-12-08 20:42:29 INFO  TC02_LoginTest:16 - -----------Starting TC_02_LoginTest---------------
+2026-12-08 20:42:29 INFO  HomePage:19 - Clicking on logging button... 
+2026-12-08 20:42:31 INFO  Login:35 - Entering email: testJohnDoe0710@gmail.com
+2026-12-08 20:42:32 INFO  Login:40 - Entering pwd: 
+2026-12-08 20:42:32 INFO  Login:45 - Clicking on login button...
+2026-12-08 20:42:36 INFO  MyAccountPage:20 - Checking if user is logged in... 
+2026-12-08 20:42:36 INFO  TC02_LoginTest:40 - User is logged in successfully!!
+2026-12-08 20:42:36 INFO  TC02_LoginTest:45 - ****** Finished TC_02_LoginTest *****

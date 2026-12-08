@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>6/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>5/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Mon Sep 07 19:48:06 IST 2026</td>
+<td>Started on:</td><td>Tue Dec 08 19:47:10 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>108 seconds (108293 ms)</td>
+<tr><td>Total time:</td><td>119 seconds (119096 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,55 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.TC02_LoginTest.verify_login()'><b>verify_login</b><br>Test class: testCases.TC02_LoginTest</td>
+<td><div><pre>java.lang.AssertionError: User is not logged in successfully!!
+	at testCases.TC02_LoginTest.verify_login(TC02_LoginTest.java:43)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1730465260", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1730465260'><pre>java.lang.AssertionError: User is not logged in successfully!!
+	at org.testng.Assert.fail(Assert.java:111)
+	at testCases.TC02_LoginTest.verify_login(TC02_LoginTest.java:43)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>5</td>
+<td>testCases.TC02_LoginTest@5fb97279</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,34 +125,29 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='testCases.TC03_LoginDDT.verify_login_ddt()'><b>verify_login_ddt</b><br>Test class: testCases.TC03_LoginDDT<br>Parameters: sfetv@mailinator.com, 2642020420, Valid</td>
-<td></td>
-<td>7</td>
-<td>testCases.TC03_LoginDDT@63cd604c</td></tr>
-<tr>
-<td title='testCases.TC03_LoginDDT.verify_login_ddt()'><b>verify_login_ddt</b><br>Test class: testCases.TC03_LoginDDT<br>Parameters: testJohnDoe0710@gmail.com, JohnDoe0710, Valid</td>
-<td></td>
-<td>9</td>
-<td>testCases.TC03_LoginDDT@63cd604c</td></tr>
-<tr>
 <td title='testCases.TC03_LoginDDT.verify_login_ddt()'><b>verify_login_ddt</b><br>Test class: testCases.TC03_LoginDDT<br>Parameters: , test@123, Invalid</td>
-<td></td>
-<td>23</td>
-<td>testCases.TC03_LoginDDT@63cd604c</td></tr>
-<tr>
-<td title='testCases.TC03_LoginDDT.verify_login_ddt()'><b>verify_login_ddt</b><br>Test class: testCases.TC03_LoginDDT<br>Parameters: sfetv@mailinator.com, xyz, Invalid</td>
 <td></td>
 <td>22</td>
 <td>testCases.TC03_LoginDDT@63cd604c</td></tr>
 <tr>
-<td title='testCases.TC02_LoginTest.verify_login()'><b>verify_login</b><br>Test class: testCases.TC02_LoginTest</td>
+<td title='testCases.TC03_LoginDDT.verify_login_ddt()'><b>verify_login_ddt</b><br>Test class: testCases.TC03_LoginDDT<br>Parameters: sfetv@mailinator.com, 2642020420, Valid</td>
 <td></td>
-<td>7</td>
-<td>testCases.TC02_LoginTest@5fb97279</td></tr>
+<td>6</td>
+<td>testCases.TC03_LoginDDT@63cd604c</td></tr>
+<tr>
+<td title='testCases.TC03_LoginDDT.verify_login_ddt()'><b>verify_login_ddt</b><br>Test class: testCases.TC03_LoginDDT<br>Parameters: testJohnDoe0710@gmail.com, JohnDoe0710, Valid</td>
+<td></td>
+<td>30</td>
+<td>testCases.TC03_LoginDDT@63cd604c</td></tr>
 <tr>
 <td title='testCases.TC03_LoginDDT.verify_login_ddt()'><b>verify_login_ddt</b><br>Test class: testCases.TC03_LoginDDT<br>Parameters: sfetv@mailinator.com, , Invalid</td>
 <td></td>
-<td>23</td>
+<td>22</td>
+<td>testCases.TC03_LoginDDT@63cd604c</td></tr>
+<tr>
+<td title='testCases.TC03_LoginDDT.verify_login_ddt()'><b>verify_login_ddt</b><br>Test class: testCases.TC03_LoginDDT<br>Parameters: sfetv@mailinator.com, xyz, Invalid</td>
+<td></td>
+<td>21</td>
 <td>testCases.TC03_LoginDDT@63cd604c</td></tr>
 </table><p>
 </body>

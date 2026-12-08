@@ -8,13 +8,13 @@
     <parameter name="os" value="Windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="testCases.TC03_LoginDDT">
+      <class name="testCases.TC02_LoginTest">
         <methods>
+          <include name="verify_login"/>
           <include name="tearDown"/>
-          <include name="verify_login_ddt" invocation-numbers="2 3"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testCases.TC03_LoginDDT -->
+      </class> <!-- testCases.TC02_LoginTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Master Suite] -->
